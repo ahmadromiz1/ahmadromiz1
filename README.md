@@ -2,14 +2,14 @@
 
 Backend Automation & Data Engineer focused on building internal tools, ETL pipelines, workflow automation, and data processing systems.
 
-I work with operational teams to transform repetitive manual processes into reliable backend systems, automated workflows, and reporting-ready data pipelines.
+I help operational teams turn repetitive manual processes into reliable backend systems, automated workflows, and reporting-ready data pipelines.
 
 ## What I Do
 
 - Backend automation for operational workflows
 - ETL and data processing pipelines
-- Financial journal automation and data validation
 - Internal tools and database-driven applications
+- Data validation and reconciliation workflows
 - System monitoring and backup automation
 - API integration and secure data handling
 
@@ -17,24 +17,35 @@ I work with operational teams to transform repetitive manual processes into reli
 
 **Languages:** Python, PHP, SQL, Java  
 **Backend:** Flask, FastAPI, CodeIgniter, REST API  
-**Database:** PostgreSQL, MySQL, SQLite  
+**Databases:** PostgreSQL, MySQL, SQLite  
 **Data & Automation:** Pandas, Selenium, ETL, Data Validation, Data Reconciliation  
 **Tools:** Git, Docker, Linux, Looker Studio, Tableau
 
 ## Featured Projects
 
+### Flight XML to Spreadsheet Automation
+
+Python ETL automation workflow for processing operational flight XML data into spreadsheet-ready reports.
+
+Repository: https://github.com/ahmadromiz1/flight-xml-to-spreadsheet-automation
+
 ### Financial Journal Automation System
-Automated operational financial journal processing with validation, balance checking, error logs, and structured output files.
+
+Automated financial journal processing with validation rules, balance checking, error logs, and structured output files.
 
 ### ETL Data Processing Pipeline
-Extract, transform, validate, and load operational data into reporting-ready formats using Python and SQL.
+
+Extract, transform, validate, and prepare operational data into reporting-ready formats using Python and SQL.
 
 ### Internal Tools Workflow System
+
 Role-based internal request and workflow tracking system with approval flow, status monitoring, and reporting.
 
 ## Career Focus
 
-I am currently focused on Backend Automation Engineer, Data Engineer, ETL Developer, Backend Developer Python, Data Integration Engineer, and Internal Tools Developer roles.
+Currently focused on Backend Automation Engineer, Data Engineer, ETL Developer, Backend Developer Python, Data Integration Engineer, and Internal Tools Developer roles.
 
-📫 Portfolio: https://ahmadromiz1.github.io  
-🔗 LinkedIn: https://linkedin.com/in/ahmadromiz
+## Links
+
+Portfolio: https://ahmadromiz1.github.io  
+LinkedIn: https://linkedin.com/in/ahmadromiz
