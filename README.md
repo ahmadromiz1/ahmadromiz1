@@ -4,6 +4,11 @@ Backend Automation & Data Engineer focused on building internal tools, ETL pipel
 
 I help operational teams turn repetitive manual processes into reliable backend systems, automated workflows, and reporting-ready data pipelines.
 
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![ETL](https://img.shields.io/badge/ETL-Automation-green)
+![Backend](https://img.shields.io/badge/Backend-Engineering-orange)
+![SQL](https://img.shields.io/badge/SQL-Database-lightgrey)
+
 ## What I Do
 
 - Backend automation for operational workflows
@@ -41,9 +46,16 @@ Extract, transform, validate, and prepare operational data into reporting-ready 
 
 Role-based internal request and workflow tracking system with approval flow, status monitoring, and reporting.
 
+## Currently Working On
+
+- Backend automation workflows
+- ETL reporting systems
+- Internal operational tools
+- Data validation pipelines
+
 ## Career Focus
 
-Currently focused on Backend Automation Engineer, Data Engineer, ETL Developer, Backend Developer Python, Data Integration Engineer, and Internal Tools Developer roles.
+Backend Automation Engineer, Data Engineer, ETL Developer, Backend Developer Python, Data Integration Engineer, and Internal Tools Developer.
 
 ## Links
 
