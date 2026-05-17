@@ -34,9 +34,11 @@ Python ETL automation workflow for processing operational flight XML data into s
 
 Repository: https://github.com/ahmadromiz1/flight-xml-to-spreadsheet-automation
 
-### Financial Journal Automation System
+### Monthly Journal Automation Demo
 
-Automated financial journal processing with validation rules, balance checking, error logs, and structured output files.
+Sanitized finance reconciliation and journal automation demo built with FastAPI, pandas, Excel processing, validation logs, background jobs, and ZIP-based result packaging.
+
+Repository: https://github.com/ahmadromiz1/monthly-journal-automation-demo
 
 ### ETL Data Processing Pipeline
 
