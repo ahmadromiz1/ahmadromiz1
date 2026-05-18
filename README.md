@@ -2,12 +2,18 @@
 
 Backend Automation & Data Engineer focused on building internal tools, ETL pipelines, workflow automation, and data processing systems.
 
-I help operational teams turn repetitive manual processes into reliable backend systems, automated workflows, and reporting-ready data pipelines.
+I help operational teams reduce repetitive manual work by turning it into reliable backend services, automated workflows, and reporting-ready data pipelines.
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![ETL](https://img.shields.io/badge/ETL-Automation-green)
 ![Backend](https://img.shields.io/badge/Backend-Engineering-orange)
 ![SQL](https://img.shields.io/badge/SQL-Database-lightgrey)
+
+## About Me
+
+I work on backend systems and data workflows that support operational processes. My projects usually sit between manual business operations and reliable software automation, covering ETL, validation, reporting pipelines, internal tools, scheduled jobs, and system integrations.
+
+My focus is practical engineering: building systems that are maintainable, auditable, and useful for day-to-day operations.
 
 ## What I Do
 
@@ -15,8 +21,8 @@ I help operational teams turn repetitive manual processes into reliable backend 
 - ETL and data processing pipelines
 - Internal tools and database-driven applications
 - Data validation and reconciliation workflows
-- System monitoring and backup automation
-- API integration and secure data handling
+- API integration and system-to-system processing
+- Reporting-ready data preparation and automation
 
 ## Tech Stack
 
@@ -40,9 +46,11 @@ Sanitized finance reconciliation and journal automation demo built with FastAPI,
 
 Repository: https://github.com/ahmadromiz1/monthly-journal-automation-demo
 
-### ETL Data Processing Pipeline
+### Operational Data Warehouse ETL Pipeline
 
-Extract, transform, validate, and prepare operational data into reporting-ready formats using Python and SQL.
+Portfolio ETL and dimensional warehouse project built with Python, Pandas, SQLAlchemy, SQLite, and YAML configuration. Handles multi-source ingestion from CSV, Excel, JSON, and mock API, then performs validation, rejected-record handling, staging loads, warehouse transformation, and reporting mart generation.
+
+Repository: https://github.com/ahmadromiz1/operational-data-warehouse-etl-pipeline
 
 ### Internal Tools Workflow System
 
@@ -51,13 +59,9 @@ Role-based internal request and workflow tracking system with approval flow, sta
 ## Currently Working On
 
 - Backend automation workflows
-- ETL reporting systems
+- ETL and reporting pipelines
 - Internal operational tools
-- Data validation pipelines
-
-## Career Focus
-
-Backend Automation Engineer, Data Engineer, ETL Developer, Backend Developer Python, Data Integration Engineer, and Internal Tools Developer.
+- Data validation and reconciliation systems
 
 ## Links
 
